@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portafolio | Ingeniero de Sistemas</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">DEV<span>.</span></div>
+    <button class="nav-toggle" id="navToggle" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#inicio" class="nav-link">Inicio</a></li>
+      <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
+      <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+      <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+      <li><a href="#contacto" class="nav-link">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="dot"></span> Disponible para proyectos
+      </div>
+      <h1 class="hero-title">
+  <span class="line name">Johan Steven Pedrosa</span>
+  <span class="line accent">Ingeniero de Sistemas</span>
+</h1>
+      <p class="hero-subtitle">
+        Desarrollo backend con <strong>Java & Spring Boot</strong> · Análisis de datos con 
+        <strong>Python & Power BI</strong> · Aseguramiento de calidad con <strong>Testing</strong>
+      </p>
+      <div class="hero-cta">
+        <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+        <a href="#contacto" class="btn btn-outline">Contactarme</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="code-card">
+        <div class="code-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="code-filename">App.java</span>
+        </div>
+        <pre class="code-body"><span class="c-purple">@SpringBootApplication</span>
+<span class="c-blue">public class</span> <span class="c-yellow">App</span> {
+
+  <span class="c-purple">@GetMapping</span>(<span class="c-green">"/api/hello"</span>)
+  <span class="c-blue">public</span> String <span class="c-yellow">hello</span>() {
+    <span class="c-blue">return</span> <span class="c-green">"¡Hola Mundo!"</span>;
+  }
+
+  <span class="c-blue">public static void</span> <span class="c-yellow">main</span>(
+    String[] args) {
+    SpringApplication
+      .<span class="c-yellow">run</span>(App.<span class="c-blue">class</span>, args);
+  }
+}</pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section class="section sobre-mi" id="sobre-mi">
+    <div class="container">
+      <div class="section-label">01 — Sobre mí</div>
+      <div class="sobre-grid">
+        <div class="sobre-img-wrap">
+          <div class="img-frame">
+            <!-- Reemplaza con tu foto -->
+            <div class="img-frame">
+  <img src="assets/foto.jpg" alt="Johan Steven Pedrosa" />
+</div>
+          </div>
+        </div>
+        <div class="sobre-text">
+          <h2 class="section-title">Construyo soluciones <span class="accent">robustas</span> y orientadas a datos</h2>
+          <p>Soy ingeniero de sistemas apasionado por crear software de calidad. Me especializo en el desarrollo de APIs REST con <strong>Java y Spring Boot</strong>, integrando buenas prácticas como arquitectura limpia, patrones de diseño y pruebas automatizadas.</p>
+          <p>Complemento mi perfil técnico con análisis de datos usando <strong>Python, Power BI y Excel avanzado</strong>, convirtiendo datos en decisiones estratégicas. El <strong>testing</strong> es parte fundamental de mi flujo de trabajo para garantizar software confiable.</p>
+          <div class="sobre-stats">
+            <div class="stat">
+              <span class="stat-num">10+</span>
+              <span class="stat-label">Proyectos</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">5+</span>
+              <span class="stat-label">Tecnologías</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Compromiso</span>
+            </div>
+          </div>
+         <a href="assets/cv-johan-pedrosa.pdf" class="btn btn-primary" download="CV-Johan-Pedrosa.pdf">
+    <i class="fas fa-download"></i> Descargar CV
+        </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HABILIDADES -->
+  <section class="section habilidades" id="habilidades">
+    <div class="container">
+      <div class="section-label">02 — Habilidades</div>
+      <h2 class="section-title">Stack <span class="accent">tecnológico</span></h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-icon backend"><i class="fab fa-java"></i></div>
+          <h3>Backend Development</h3>
+          <ul>
+            <li><span class="tag">Java</span></li>
+            <li><span class="tag">Spring Boot</span></li>
+            <li><span class="tag">REST APIs</span></li>
+            <li><span class="tag">JPA / Hibernate</span></li>
+            <li><span class="tag">Maven</span></li>
+            <li><span class="tag">MySQL / PostgreSQL</span></li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon data"><i class="fas fa-chart-bar"></i></div>
+          <h3>Análisis de Datos</h3>
+          <ul>
+            <li><span class="tag">Python</span></li>
+            <li><span class="tag">Pandas / NumPy</span></li>
+            <li><span class="tag">Power BI</span></li>
+            <li><span class="tag">Excel Avanzado</span></li>
+            <li><span class="tag">DAX</span></li>
+            <li><span class="tag">Matplotlib</span></li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon testing"><i class="fas fa-vial"></i></div>
+          <h3>Testing & QA</h3>
+          <ul>
+            <li><span class="tag">JUnit 5</span></li>
+            <li><span class="tag">Mockito</span></li>
+            <li><span class="tag">Selenium</span></li>
+            <li><span class="tag">Postman</span></li>
+            <li><span class="tag">TDD</span></li>
+            <li><span class="tag">SonarQube</span></li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon tools"><i class="fas fa-tools"></i></div>
+          <h3>Herramientas & DevOps</h3>
+          <ul>
+            <li><span class="tag">Git / GitHub</span></li>
+            <li><span class="tag">Docker</span></li>
+            <li><span class="tag">Jenkins</span></li>
+            <li><span class="tag">Linux</span></li>
+            <li><span class="tag">Jira</span></li>
+            <li><span class="tag">VS Code</span></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section class="section proyectos" id="proyectos">
+    <div class="container">
+      <div class="section-label">03 — Proyectos</div>
+      <h2 class="section-title">Trabajo <span class="accent">destacado</span></h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-img p1">
+            <i class="fas fa-server"></i>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span>Java</span><span>Spring Boot</span><span>MySQL</span>
+            </div>
+            <h3>API REST — Gestión de Inventarios</h3>
+            <p>API RESTful con autenticación JWT, documentación Swagger y arquitectura en capas. Incluye pruebas unitarias con JUnit y Mockito.</p>
+            <div class="project-links">
+              <a href="#" class="btn-link"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="btn-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img p2">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span>Python</span><span>Power BI</span><span>Pandas</span>
+            </div>
+            <h3>Dashboard — Análisis de Ventas</h3>
+            <p>Pipeline de datos con Python para limpieza y transformación, visualizado en Power BI con KPIs en tiempo real y análisis predictivo.</p>
+            <div class="project-links">
+              <a href="#" class="btn-link"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="btn-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img p3">
+            <i class="fas fa-vial"></i>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span>Selenium</span><span>JUnit</span><span>TDD</span>
+            </div>
+            <h3>Suite de Pruebas — E-commerce</h3>
+            <p>Framework de automatización de pruebas para una plataforma de e-commerce, cubriendo flujos críticos con Page Object Model.</p>
+            <div class="project-links">
+              <a href="#" class="btn-link"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="btn-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img p4">
+            <i class="fas fa-database"></i>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span>Spring Boot</span><span>Docker</span><span>PostgreSQL</span>
+            </div>
+            <h3>Microservicio — Pagos</h3>
+            <p>Microservicio dockerizado con manejo de eventos, integración con pasarelas de pago y monitoreo con Spring Actuator.</p>
+            <div class="project-links">
+              <a href="#" class="btn-link"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="btn-link"><i class="fas fa-external-link-alt"></i> Demo</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section contacto" id="contacto">
+    <div class="container">
+      <div class="section-label">04 — Contacto</div>
+      <h2 class="section-title">Trabajemos <span class="accent">juntos</span></h2>
+      <p class="contact-sub">¿Tienes un proyecto en mente? Escríbeme y hablamos.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:tucorreo@email.com">ingeniero.steven.pedrosa@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/johan-steven-pedrosa-cardenas-3695b7174/" target="_blank">https://www.linkedin.com/in/johan-steven-pedrosa-cardenas-3695b7174/</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/INGENIERO-STEVEN-PEDROSA" target="_blank">github/INGENIERO-STEVEN-PEDROSA</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <span class="contact-label">WhatsApp</span>
+              <a href="https://wa.me/3132920379" target="_blank">+57 313 292 0379</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" placeholder="Tu nombre" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="tu@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" rows="5" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            <i class="fas fa-paper-plane"></i> Enviar mensaje
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>Diseñado y desarrollado con <span class="accent">❤</span> · <span id="year"></span></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
